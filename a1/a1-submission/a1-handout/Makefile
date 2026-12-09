@@ -5,3 +5,6 @@ test: test_bitvec8.c bitvec8.c bitvec8.h
 
 clean: 
 	rm test_bitvec8
+
+
+
