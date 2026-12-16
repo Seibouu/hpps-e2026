@@ -9,7 +9,7 @@
   - HPPS - OpenMP
   - HPPS - Parallel Speedup and Scalability
 
-* Thursday
+* Thursday (cursorily)
 
   - HPPS - Loop Dependency Analysis
   - HPPS - Loop Transformations
@@ -29,6 +29,8 @@
 * [Loop interchange](https://sid.erda.dk/share_redirect/AjdMSpVIjr/videos/6-l-1/interchange.mp4)
 
 ## Slides
+
+- [Tuesday](5a.pdf)
 
 ## Exercises: parallel programming with OpenMP
 
